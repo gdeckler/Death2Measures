@@ -1,0 +1,194 @@
+{
+  "id": "death2measures",
+  "repo": "Death2Measures",
+  "repoId": 1514205723,
+  "ownerId": 14352511,
+  "name": "Death 2 Measures",
+  "aliases": [
+    "D2M"
+  ],
+  "platform": "windows-x64",
+  "lifecycle": "public",
+  "manual": ".death2/support.json",
+  "stable": "1.36.0",
+  "versions": [
+    {
+      "label": "1.36.0",
+      "channel": "stable",
+      "commit": "a1e6795fd23463273279e238a9ad69787ffeff80",
+      "tag": "v1.36.0",
+      "date": "2026-12-30"
+    }
+  ],
+  "documents": [
+    {
+      "id": "install",
+      "title": "Choose an installation scope",
+      "keywords": "setup Windows x64 all users just me duplicate copies",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/install.md"
+    },
+    {
+      "id": "ribbon",
+      "title": "Restore the missing External Tools ribbon button",
+      "keywords": "Power BI Ribbon.msi personal registration restart",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/ribbon.md"
+    },
+    {
+      "id": "connect",
+      "title": "Connect to a running Power BI Desktop model",
+      "keywords": "live model report name PID local port rescan saved layout",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/connect.md"
+    },
+    {
+      "id": "projects",
+      "title": "Open a PBIP project or saved PBIX",
+      "keywords": "PBIR PBIT report folders pointer thin shared model",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/projects.md"
+    },
+    {
+      "id": "trace",
+      "title": "Trace a hidden dependency before a change",
+      "keywords": "Harbor Pine Color conditional background tooltip reference",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/trace.md"
+    },
+    {
+      "id": "unused",
+      "title": "Interpret No local use and Zero consumers",
+      "keywords": "unused objects held at zero observed protected",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/unused.md"
+    },
+    {
+      "id": "blocked",
+      "title": "Investigate a partial scan or blocked removal",
+      "keywords": "cannot remove field coverage view checks missing evidence",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/blocked.md"
+    },
+    {
+      "id": "hide",
+      "title": "Preview Hide and Unhide changes",
+      "keywords": "visibility hidden table visible column authoring lists",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/hide.md"
+    },
+    {
+      "id": "backup",
+      "title": "Review a cleaned copy and restore a backup",
+      "keywords": "d2backup local project restore fields TMDL recovery",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/backup.md"
+    },
+    {
+      "id": "storage",
+      "title": "Estimate storage savings for unused fields",
+      "keywords": "measured bytes unknown size compression refresh",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/storage.md"
+    },
+    {
+      "id": "tests",
+      "title": "Test measures and trace DAX errors",
+      "keywords": "local Import model review tests Timing Lab calculation failure",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/tests.md"
+    },
+    {
+      "id": "session",
+      "title": "Save and resume a review",
+      "keywords": "offline session d2session findings.json history Ctrl S",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/session.md"
+    },
+    {
+      "id": "signin",
+      "title": "Troubleshoot an empty workspace list",
+      "keywords": "sign in wrong account access denied expired session throttling",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "1.36.0",
+      "scope": {
+        "exact": "1.36.0"
+      },
+      "path": "support/signin.md"
+    }
+  ]
+}
